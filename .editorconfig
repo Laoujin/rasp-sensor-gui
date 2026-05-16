@@ -18,3 +18,6 @@ insert_final_newline = false
 
 [*.md]
 trim_trailing_whitespace = false
+
+[*.{ps1,bat,cmd}]
+end_of_line = crlf
